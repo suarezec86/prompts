@@ -51,7 +51,7 @@ Se priorizarán herramientas gratuitas y open source.
 
 ## PROMPT 0.1 – Sistemas operativos y terminal
 
-```bach
+```text
 **Objetivo:** adquirir los conocimientos de sistemas operativos necesarios para trabajar con herramientas de desarrollo y CI/CD.
 
 ### Prompt
@@ -108,6 +108,7 @@ Enséñame los fundamentos necesarios para trabajar profesionalmente con CI/CD.
 
 ## PROMPT 0.2 – Programación con Python
 
+```text
 **Objetivo:** dominar los fundamentos de Python necesarios para desarrollar y automatizar procesos de datos.
 
 ### Prompt
@@ -167,11 +168,12 @@ Enséñame los conocimientos de programación que necesito antes de estudiar CI/
 3. Proyecto ETL.
 4. Estructura profesional de un repositorio.
 5. Documentación técnica.
-
+```
 ---
 
 ## PROMPT 0.3 – Bases de datos y SQL
 
+```text
 **Objetivo:** desarrollar conocimientos sólidos de SQL y bases de datos para trabajar con pipelines de datos.
 
 ### Prompt
@@ -232,11 +234,12 @@ Enséñame los conocimientos necesarios para trabajar con CI/CD en proyectos de 
 3. Ejercicios resueltos.
 4. Proyecto de integración Python y SQL.
 5. Documentación técnica.
-
+```
 ---
 
 ## PROMPT 0.4 – Fundamentos de Data Engineering
 
+```text
 **Objetivo:** comprender cómo se construyen, procesan y mantienen los flujos de datos.
 
 ### Prompt
@@ -297,11 +300,12 @@ Enséñame los fundamentos necesarios antes de estudiar CI/CD.
 3. Modelo de datos.
 4. Documentación de arquitectura.
 5. Informe de conocimientos adquiridos.
-
+```
 ---
 
 # 3. PHASE 1 – CI/CD SPECIALIZATION
 
+```text
 ## PROMPT A1 – Fundamentos de CI/CD
 
 **Nivel:** A1 – Principiante.
@@ -363,11 +367,12 @@ Enséñame desde cero los fundamentos de CI/CD.
 3. Ejercicios de Git.
 4. Primer pipeline conceptual.
 5. Documentación técnica.
-
+```
 ---
 
 ## PROMPT A2 – Herramientas y automatización
 
+```text
 **Nivel:** A2 – Básico.
 
 **Objetivo:** aprender a gestionar código y automatizar procesos mediante GitHub Actions.
@@ -430,11 +435,12 @@ Enséñame a utilizar herramientas de control de versiones y automatización apl
 3. Automatización de scripts Python.
 4. Pipeline básico de CI.
 5. Documentación de los procesos.
-
+```
 ---
 
 ## PROMPT B1 – CI aplicado a Data Engineering
 
+```text
 **Nivel:** B1 – Intermedio.
 
 **Objetivo:** implementar integración continua en proyectos reales de datos.
@@ -499,11 +505,12 @@ Enséñame a construir procesos de integración continua para proyectos de datos
 4. DAG de Airflow.
 5. Workflow CI automatizado.
 6. Documentación técnica.
-
+```
 ---
 
 ## PROMPT B2 – Despliegue profesional
 
+```text
 **Nivel:** B2 – Intermedio avanzado.
 
 **Objetivo:** implementar procesos profesionales de Continuous Delivery y Continuous Deployment.
@@ -570,11 +577,12 @@ Enséñame a implementar procesos profesionales de despliegue automatizado para 
 4. Automatización de despliegues.
 5. Estrategia de rollback.
 6. Documentación de arquitectura.
-
+```
 ---
 
 ## PROMPT C1 – Arquitectura avanzada
 
+```text
 **Nivel:** C1 – Avanzado.
 
 **Objetivo:** diseñar arquitecturas CI/CD escalables para plataformas de datos.
@@ -636,11 +644,12 @@ Enséñame a diseñar arquitecturas CI/CD avanzadas y escalables.
 3. Arquitectura de despliegue avanzada.
 4. Implementación de observabilidad.
 5. Documentación técnica.
-
+```
 ---
 
 ## PROMPT C2 – Dominio y liderazgo técnico
 
+```text
 **Nivel:** C2 – Experto.
 
 **Objetivo:** desarrollar la capacidad de diseñar, gobernar y optimizar ecosistemas empresariales de CI/CD.
@@ -704,11 +713,12 @@ Enséñame a diseñar, gobernar y optimizar plataformas empresariales de integra
 3. Framework de automatización.
 4. Plan de observabilidad y recuperación.
 5. Documentación de arquitectura.
-
+```
 ---
 
 # 4. CAPSTONE PROJECT – END-TO-END DATA PIPELINE
 
+```text
 ## PROMPT – Proyecto integrador
 
 Actúa como arquitecto senior de Data Engineering y CI/CD.
@@ -775,7 +785,7 @@ El proyecto debe integrar los conocimientos adquiridos durante los prerrequisito
 12. Evidencias de funcionamiento.
 
 El resultado debe ser un proyecto de portafolio que pueda presentar en entrevistas para posiciones de Data Engineer y DataOps Engineer.
-
+```
 ---
 
 # 5. Control general del progreso

@@ -126,4 +126,6 @@ Después, construye el programa completo y entrega el documento Markdown con tod
 
 No me hagas preguntas innecesarias. Si faltan detalles, utiliza criterios profesionales y explica brevemente las suposiciones realizadas.
 
+El resultado es un solo archivo Markdown (.md).
+
 **Tema que quiero aprender: [ESCRIBIR AQUÍ EL TEMA]**
