@@ -2,7 +2,7 @@
 
 ## Programa progresivo con prompts independientes para ChatGPT
 
-**Nivel de referencia:** A1--C2, adaptado como escala técnica de
+**Nivel de referencia:** A1–C2, adaptado como escala técnica de
 aprendizaje. No representa una certificación oficial ni equivale a los
 niveles CEFR de idiomas.
 
@@ -11,7 +11,7 @@ desarrollo hasta su despliegue, seguimiento y mantenimiento, usando
 proyectos reales y herramientas gratuitas o de código abierto siempre
 que sea posible.
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 # 1. Descripción general del programa
 
@@ -46,17 +46,17 @@ facilitar el entorno.
 
 ## Duración orientativa
 
-  Etapa                              Dedicación estimada
-  -------------------------------- ---------------------
-  Phase 0 -- Prerrequisitos                 15--25 horas
-  Phase 1 -- Especialización               90--130 horas
-  Phase 2 -- Proyecto integrador            25--40 horas
-  **Total**                           **130--195 horas**
+| Etapa | Dedicación estimada |
+|–-|–-:|
+| Phase 0 – Prerrequisitos | 15–25 horas |
+| Phase 1 – Especialización | 90–130 horas |
+| Phase 2 – Proyecto integrador | 25–40 horas |
+| **Total** | **130–195 horas** |
 
 El tiempo real dependerá de cuánto domines ya y de la profundidad de los
 proyectos.
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 # 2. Objetivos de aprendizaje
 
@@ -80,81 +80,40 @@ Al terminar la ruta podrás:
 
 ## Qué significa cada nivel en esta ruta
 
-  -----------------------------------------------------------------------
-  Nivel                               Alcance práctico
-  ----------------------------------- -----------------------------------
-  A1 -- Fundamentos                   Comprender el ciclo de vida de ML y
-                                      el propósito de MLOps.
-
-  A2 -- Herramientas básicas          Preparar un proyecto reproducible y
-                                      registrar experimentos.
-
-  B1 -- Aplicación intermedia         Crear pipelines y automatizar
-                                      tareas de ML.
-
-  B2 -- Implementación profesional    Probar, empaquetar, desplegar y
-                                      servir modelos.
-
-  C1 -- Arquitectura avanzada         Supervisar, gobernar y diseñar
-                                      sistemas confiables.
-
-  C2 -- Dominio experto               Tomar decisiones de arquitectura,
-                                      operación y liderazgo técnico.
-  -----------------------------------------------------------------------
+| Nivel | Alcance práctico |
+|–-|–-|
+| A1 – Fundamentos | Comprender el ciclo de vida de ML y el propósito de MLOps. |
+| A2 – Herramientas básicas | Preparar un proyecto reproducible y registrar experimentos. |
+| B1 – Aplicación intermedia | Crear pipelines y automatizar tareas de ML. |
+| B2 – Implementación profesional | Probar, empaquetar, desplegar y servir modelos. |
+| C1 – Arquitectura avanzada | Supervisar, gobernar y diseñar sistemas confiables. |
+| C2 – Dominio experto | Tomar decisiones de arquitectura, operación y liderazgo técnico. |
 
 Los niveles son acumulativos, pero no es necesario estudiar una
 herramienta por el simple hecho de incluirla. La prioridad es comprender
 el problema que resuelve.
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 # 3. Herramientas y tecnologías
 
 ## Stack principal recomendado
 
-  -----------------------------------------------------------------------
-  Área                    Herramienta             Uso
-  ----------------------- ----------------------- -----------------------
-  Lenguaje                Python                  Preparación,
-                                                  entrenamiento y
-                                                  servicios.
-
-  Datos                   pandas, NumPy,          Manipulación de datos y
-                          scikit-learn            modelos clásicos.
-
-  Control de versiones    Git y GitHub            Historial del código y
-                                                  colaboración.
-
-  Entornos                venv y pip              Dependencias aisladas.
-
-  Experimentos y registro MLflow                  Parámetros, métricas,
-                                                  artefactos y modelos.
-
-  Versionado de datos     DVC                     Seguimiento de datos y
-                                                  pipelines.
-
-  Contenedores            Docker                  Empaquetar aplicaciones
-                                                  y modelos.
-
-  API                     FastAPI                 Publicar predicciones
-                                                  mediante HTTP.
-
-  Pruebas                 pytest                  Validar código, datos y
-                                                  servicios.
-
-  Automatización          GitHub Actions          Ejecutar pruebas y
-                                                  flujos automáticos.
-
-  Orquestación            Prefect                 Coordinar tareas y
-                                                  pipelines.
-
-  Monitoreo               Evidently y             Revisar calidad,
-                          Prometheus/Grafana      cambios y métricas
-                                                  operativas.
-
-  Persistencia            SQLite y archivos       Laboratorios sencillos
-                          locales                 y reproducibles.
-  -----------------------------------------------------------------------
+| Área | Herramienta | Uso |
+|–-|–-|–-|
+| Lenguaje | Python | Preparación, entrenamiento y servicios. |
+| Datos | pandas, NumPy, scikit-learn | Manipulación de datos y modelos clásicos. |
+| Control de versiones | Git y GitHub | Historial del código y colaboración. |
+| Entornos | venv y pip | Dependencias aisladas. |
+| Experimentos y registro | MLflow | Parámetros, métricas, artefactos y modelos. |
+| Versionado de datos | DVC | Seguimiento de datos y pipelines. |
+| Contenedores | Docker | Empaquetar aplicaciones y modelos. |
+| API | FastAPI | Publicar predicciones mediante HTTP. |
+| Pruebas | pytest | Validar código, datos y servicios. |
+| Automatización | GitHub Actions | Ejecutar pruebas y flujos automáticos. |
+| Orquestación | Prefect | Coordinar tareas y pipelines. |
+| Monitoreo | Evidently y Prometheus/Grafana | Revisar calidad, cambios y métricas operativas. |
+| Persistencia | SQLite y archivos locales | Laboratorios sencillos y reproducibles. |
 
 ## Herramientas opcionales para conocer después
 
@@ -171,14 +130,14 @@ el problema que resuelve.
 funcional; después estudiar herramientas más complejas cuando exista una
 necesidad concreta.
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
-# 4. Prerrequisitos -- Phase 0
+# 4. Prerrequisitos – Phase 0
 
 Antes de entrar en la especialización, revisa estos módulos. Si ya
 dominas un tema, solicita un diagnóstico corto y avanza sin repetirlo.
 
-## P0.1 -- Python para proyectos de ML
+## P0.1 – Python para proyectos de ML
 
 -   Funciones, módulos y manejo de errores.
 -   Lectura y escritura de CSV, JSON y Parquet.
@@ -191,7 +150,7 @@ dominas un tema, solicita un diagnóstico corto y avanza sin repetirlo.
 **Criterio práctico:** poder convertir un notebook sencillo en un
 pequeño proyecto Python organizado.
 
-## P0.2 -- Fundamentos de machine learning
+## P0.2 – Fundamentos de machine learning
 
 -   Diferencia entre aprendizaje supervisado y no supervisado.
 -   Clasificación y regresión.
@@ -204,7 +163,7 @@ pequeño proyecto Python organizado.
 **Criterio práctico:** entrenar un modelo sencillo, medirlo y generar
 predicciones con datos nuevos.
 
-## P0.3 -- Git y estructura de proyectos
+## P0.3 – Git y estructura de proyectos
 
 -   Repositorios, commits, ramas y merges.
 -   `.gitignore`.
@@ -216,7 +175,7 @@ predicciones con datos nuevos.
 **Criterio práctico:** crear un repositorio reproducible y explicar cómo
 otra persona puede ejecutarlo.
 
-## P0.4 -- Entornos, terminal y HTTP
+## P0.4 – Entornos, terminal y HTTP
 
 -   Terminal y comandos básicos.
 -   Instalación de paquetes.
@@ -228,26 +187,19 @@ otra persona puede ejecutarlo.
 **Criterio práctico:** ejecutar un programa desde terminal y consumir
 una API sencilla.
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 # 5. Prompts independientes por nivel
 
 Cada bloque siguiente es un prompt autónomo. Copia el bloque completo en
 una conversación nueva. No necesita información de otros chats.
 
-## A1 -- Fundamentos de MLOps
+## A1 – Fundamentos de MLOps
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt A1 -- Fundamentos de MLOps
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt A1 – Fundamentos de MLOps
+
+```text
 # A1 – Fundamentos de MLOps
 
 ## Objetivo
@@ -308,22 +260,12 @@ Guíame para dibujar y documentar el ciclo de vida de un modelo de predicción d
 Empieza por el diagnóstico. No desarrolles todo el temario en una sola respuesta; enséñame paso a paso.
 ```
 
-```{=html}
-</details>
-```
-## A2 -- Entornos, experimentos y versionado
+## A2 – Entornos, experimentos y versionado
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt A2 -- Herramientas básicas de MLOps
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt A2 – Herramientas básicas de MLOps
+
+```text
 # A2 – Herramientas básicas de MLOps
 
 ## Objetivo
@@ -384,22 +326,12 @@ Construye un proyecto de clasificación con un dataset público y pequeño. Orga
 Usa almacenamiento local para comenzar. Explica cualquier alternativa remota sin exigir una cuenta paga. Empieza con el diagnóstico y guía un laboratorio a la vez.
 ```
 
-```{=html}
-</details>
-```
-## B1 -- Pipelines y automatización de ML
+## B1 – Pipelines y automatización de ML
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt B1 -- Pipelines de machine learning
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt B1 – Pipelines de machine learning
+
+```text
 # B1 – Aplicación intermedia: pipelines y automatización de ML
 
 ## Objetivo
@@ -469,22 +401,12 @@ Incorpora Prefect solo después de tener una versión funcional con Python. Inte
 Trabaja primero en local. No introduzcas Kubernetes ni servicios cloud en esta etapa. Comienza con el diagnóstico y avanza laboratorio por laboratorio.
 ```
 
-```{=html}
-</details>
-```
-## B2 -- CI/CD, pruebas, contenedores y despliegue
+## B2 – CI/CD, pruebas, contenedores y despliegue
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt B2 -- Implementación profesional de MLOps
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt B2 – Implementación profesional de MLOps
+
+```text
 # B2 – Implementación profesional de MLOps
 
 ## Objetivo
@@ -559,22 +481,12 @@ No publiques servicios ni incurras en costos. El despliegue local es suficiente 
 Explica cada archivo y comando. Empieza por el diagnóstico y no avances si la API básica aún no funciona.
 ```
 
-```{=html}
-</details>
-```
-## C1 -- Monitoreo, confiabilidad y arquitectura avanzada
+## C1 – Monitoreo, confiabilidad y arquitectura avanzada
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt C1 -- Monitoreo y arquitectura avanzada de MLOps
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt C1 – Monitoreo y arquitectura avanzada de MLOps
+
+```text
 # C1 – Arquitectura avanzada: monitoreo y confiabilidad de MLOps
 
 ## Objetivo
@@ -641,22 +553,12 @@ Incluye un escenario de incidente: el modelo empieza a recibir datos con una dis
 No introduzcas Kubernetes como requisito. Si lo mencionas, explica primero qué necesidad resuelve y cuándo vale la pena. Comienza con el diagnóstico y guía la implementación paso a paso.
 ```
 
-```{=html}
-</details>
-```
-## C2 -- Diseño experto y liderazgo técnico
+## C2 – Diseño experto y liderazgo técnico
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt C2 -- Diseño experto de plataformas MLOps
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt C2 – Diseño experto de plataformas MLOps
+
+```text
 # C2 – Dominio experto: diseño de plataformas MLOps y liderazgo técnico
 
 ## Objetivo
@@ -736,28 +638,18 @@ Compara una arquitectura mínima local/open source con una alternativa cloud o b
 Comienza con el diagnóstico. Trabaja cada decisión como un caso real de arquitectura y no avances hasta que sus fundamentos estén claros.
 ```
 
-```{=html}
-</details>
-```
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
-# 6. Prompt del proyecto integrador -- Phase 2
+# 6. Prompt del proyecto integrador – Phase 2
 
 Este proyecto reúne las habilidades de la ruta en un caso que puede
 publicarse en GitHub como portafolio.
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-Prompt -- Proyecto integrador MLOps end-to-end
-```{=html}
-</summary>
-```
-``` text
+
+### Prompt – Proyecto integrador MLOps end-to-end
+
+```text
 # Proyecto integrador – Plataforma MLOps end-to-end
 
 ## Objetivo
@@ -929,55 +821,26 @@ No marques una actividad como terminada sin revisar la evidencia que comparta. N
 Empieza por definir el caso de negocio, comprobar mis conocimientos y revisar el entorno. Después desarrolla únicamente el primer hito.
 ```
 
-```{=html}
-</details>
-```
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 # 7. Ruta de ejecución
 
 ## Orden recomendado
 
-  ------------------------------------------------------------------------
-                         Orden Prompt                Resultado esperado
-  ---------------------------- --------------------- ---------------------
-                             1 P0.1 -- Python para   Proyecto Python
-                               proyectos de ML       organizado.
-
-                             2 P0.2 -- Fundamentos   Modelo sencillo
-                               de ML                 entrenado y medido.
-
-                             3 P0.3 -- Git y         Repositorio
-                               proyectos             reproducible.
-
-                             4 P0.4 -- Terminal,     Entorno listo para
-                               entornos y HTTP       trabajar.
-
-                             5 A1 -- Fundamentos     Comprensión del ciclo
-                               MLOps                 de vida.
-
-                             6 A2 -- Experimentos y  MLflow y DVC en un
-                               versionado            proyecto.
-
-                             7 B1 -- Pipelines       Flujo de
-                                                     entrenamiento
-                                                     automatizado.
-
-                             8 B2 -- CI/CD y         API, Docker y pruebas
-                               despliegue            automáticas.
-
-                             9 C1 -- Monitoreo       Métricas, drift y
-                                                     respuesta a
-                                                     incidentes.
-
-                            10 C2 -- Arquitectura    Decisiones y
-                               experta               estándares de
-                                                     plataforma.
-
-                            11 Phase 2 -- Capstone   Proyecto integral
-                                                     para portafolio.
-  ------------------------------------------------------------------------
+| Orden | Prompt | Resultado esperado |
+|–-:|–-|–-|
+| 1 | P0.1 – Python para proyectos de ML | Proyecto Python organizado. |
+| 2 | P0.2 – Fundamentos de ML | Modelo sencillo entrenado y medido. |
+| 3 | P0.3 – Git y proyectos | Repositorio reproducible. |
+| 4 | P0.4 – Terminal, entornos y HTTP | Entorno listo para trabajar. |
+| 5 | A1 – Fundamentos MLOps | Comprensión del ciclo de vida. |
+| 6 | A2 – Experimentos y versionado | MLflow y DVC en un proyecto. |
+| 7 | B1 – Pipelines | Flujo de entrenamiento automatizado. |
+| 8 | B2 – CI/CD y despliegue | API, Docker y pruebas automáticas. |
+| 9 | C1 – Monitoreo | Métricas, drift y respuesta a incidentes. |
+| 10 | C2 – Arquitectura experta | Decisiones y estándares de plataforma. |
+| 11 | Phase 2 – Capstone | Proyecto integral para portafolio. |
 
 ## Recomendación de estudio
 
@@ -997,26 +860,26 @@ Terraform ni una plataforma cloud. Son temas valiosos, pero primero
 debes dominar versionado, experimentos, pipelines, pruebas, APIs,
 contenedores y monitoreo básico.
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 # 8. Control general del progreso
 
 Utiliza esta tabla como registro maestro. Actualiza el estado cuando
 termines una práctica y tengas evidencia.
 
-  Código   Módulo                             Estado      Evidencia
-  -------- ---------------------------------- ----------- -----------
-  P0.1     Python para proyectos de ML        Pendiente   
-  P0.2     Fundamentos de machine learning    Pendiente   
-  P0.3     Git y estructura de proyectos      Pendiente   
-  P0.4     Terminal, entornos y HTTP          Pendiente   
-  A1       Fundamentos de MLOps               Pendiente   
-  A2       Experimentos y versionado          Pendiente   
-  B1       Pipelines y automatización         Pendiente   
-  B2       CI/CD, Docker y despliegue         Pendiente   
-  C1       Monitoreo y confiabilidad          Pendiente   
-  C2       Arquitectura y liderazgo técnico   Pendiente   
-  CAP      Proyecto integrador                Pendiente   
+| Código | Módulo | Estado | Evidencia |
+|–-|–-|–-|–-|
+| P0.1 | Python para proyectos de ML | Pendiente | |
+| P0.2 | Fundamentos de machine learning | Pendiente | |
+| P0.3 | Git y estructura de proyectos | Pendiente | |
+| P0.4 | Terminal, entornos y HTTP | Pendiente | |
+| A1 | Fundamentos de MLOps | Pendiente | |
+| A2 | Experimentos y versionado | Pendiente | |
+| B1 | Pipelines y automatización | Pendiente | |
+| B2 | CI/CD, Docker y despliegue | Pendiente | |
+| C1 | Monitoreo y confiabilidad | Pendiente | |
+| C2 | Arquitectura y liderazgo técnico | Pendiente | |
+| CAP | Proyecto integrador | Pendiente | |
 
 ## Estados permitidos
 
@@ -1055,7 +918,7 @@ termines una práctica y tengas evidencia.
 -   Prometheus: https://prometheus.io/docs/
 -   Grafana: https://grafana.com/docs/
 
-------------------------------------------------------------------------
+––––––––––––––––––––––––––––––––––––
 
 **Resultado esperado de la ruta:** poder construir y explicar una
 solución MLOps funcional, reproducible y monitoreada, justificar sus
